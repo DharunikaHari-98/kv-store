@@ -1,7 +1,7 @@
 FROM eclipse-temurin:21-jdk AS build
 WORKDIR /app
 COPY . .
-RUN ./build.sh
+RUN bash ./build.sh
 
 FROM eclipse-temurin:21-jre
 WORKDIR /app

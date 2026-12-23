@@ -27,8 +27,8 @@ It is an **LSM tree**, the design behind LevelDB, RocksDB and Bigtable.
 ## Run
 Needs Java 17+ (tested on 21).
 ```bash
-./build.sh                 # compile + 30 tests
-./scripts/crash-test.sh    # kill -9 crash test
+bash ./build.sh                 # compile + 30 tests
+bash ./scripts/crash-test.sh    # kill -9 crash test
 java -cp out/kv-store.jar kv.Main bench /tmp/kvbench
 java -jar out/kv-store.jar serve ./data      # http://127.0.0.1:8100
 
